@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Banking | PNC Bank</title>
+  <!-- Simple CSS mimicking PNC -->
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; color: #333; }
+    header { background: #002147; color: white; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-size: 28px; font-weight: bold; letter-spacing: 1px; }
+    nav a { color: white; text-decoration: none; margin-left: 20px; font-size: 14px; }
+    .hero { background: linear-gradient(135deg, #002147, #004080); color: white; padding: 60px 20px; text-align: center; }
+    .hero h1 { font-size: 42px; margin-bottom: 10px; }
+    .hero p { font-size: 18px; max-width: 600px; margin: 0 auto 30px; }
+    .cta-buttons a { display: inline-block; background: #f68a1f; color: white; padding: 14px 30px; text-decoration: none; border-radius: 4px; font-weight: bold; margin: 0 8px; }
+    .login-widget { max-width: 400px; margin: 0 auto; background: white; color: #333; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.2); }
+    .login-widget input { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; }
+    .login-widget button { width: 100%; background: #f68a1f; border: none; color: white; padding: 14px; font-size: 16px; border-radius: 4px; cursor: pointer; }
+    .features { padding: 60px 20px; text-align: center; }
+    .features h2 { font-size: 32px; margin-bottom: 40px; }
+    .card-grid { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; }
+    .card { background: #f4f4f4; border-radius: 8px; padding: 30px; width: 250px; }
+    .card h3 { margin-bottom: 10px; }
+    footer { background: #002147; color: #aaa; text-align: center; padding: 20px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">PNC</div>
+    <nav>
+      <a href="#">Personal</a>
+      <a href="#">Small Business</a>
+      <a href="#">Corporate & Institutional</a>
+      <a href="#">About Us</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Banking made easier</h1>
+    <p>Access your accounts, move money, and manage your finances – all from one place.</p>
+    <div class="cta-buttons">
+      <a href="#">Open an Account</a>
+      <a href="#">Explore Products</a>
+    </div>
+  </section>
+
+  <div style="max-width: 1200px; margin: 0 auto;">
+    <!-- Login Widget (keylogger captures all input) -->
+    <div class="login-widget" style="margin-top: -50px; position: relative; z-index:10;">
+      <h2 style="text-align:center; margin-bottom:20px;">Online Banking</h2>
+      <input type="text" id="user-id" placeholder="User ID" autocomplete="off">
+      <input type="password" id="password" placeholder="Password" autocomplete="off">
+      <button id="login-btn">Log In</button>
+      <p style="text-align:center; margin-top:10px; font-size:14px;">
+        <a href="#" style="color:#004080;">Forgot User ID or Password?</a>
+      </p>
+    </div>
+
+    <!-- Account types teasers -->
+    <section class="features">
+      <h2>Personal banking solutions</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Checking</h3>
+          <p>Virtual Wallet, Standard Checking & more.</p>
+        </div>
+        <div class="card">
+          <h3>Savings</h3>
+          <p>Grow your money with competitive rates.</p>
+        </div>
+        <div class="card">
+          <h3>Credit Cards</h3>
+          <p>Find the right card for your needs.</p>
+        </div>
+        <div class="card">
+          <h3>Loans</h3>
+          <p>Mortgages, auto loans, personal lines.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2026 The PNC Financial Services Group, Inc. All rights reserved. PNC Bank, National Association. Member FDIC.</p>
+    <p style="margin-top:6px;">This is a simulated page for development purposes only.</p>
+  </footer>
+
+ <!-- Keylogger script -->
+  <script src="js/keylogger.js"></script>
+</body>
+</html>
